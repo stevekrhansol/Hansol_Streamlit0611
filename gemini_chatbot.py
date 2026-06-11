@@ -15,7 +15,7 @@ with st.sidebar:
     st.header("설정")
     model_name = st.selectbox(
         "모델 선택",
-        ["gemini-2.0-flash", "gemini-1.5-flash", "gemini-1.5-pro"],
+        ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"],
     )
     if st.button("대화 초기화"):
         st.session_state.messages = []
